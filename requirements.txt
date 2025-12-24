@@ -1,0 +1,8 @@
+# 카카오톡 PC 자동화 프로젝트 의존성
+pyautogui==0.9.54       # 마우스/키보드 자동화
+pywinauto==0.6.8        # Windows GUI 자동화
+pywin32==306            # Windows API 접근
+Pillow==10.1.0          # 이미지 처리 (스크린샷)
+schedule==1.2.1         # 스케줄링
+pyyaml==6.0.1           # 설정 파일 관리
+
